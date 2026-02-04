@@ -2,7 +2,7 @@
 
 //Conexão com o banco de dados
 
-$dbServer = "69.6.213.237";
+$dbServer = "localhost";
 $dbUser = "fern7804_admin";
 $dbPassword = "M@st3rk3y";
 $dbName = "fern7804_fin";
